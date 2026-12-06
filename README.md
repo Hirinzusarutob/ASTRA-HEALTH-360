@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/Status-Prototype-informational" alt="Prototype"/>
 </p>
 
+## Live Demo
+
+**[Open ASTRA HEALTH 360](https://astra-health-360.onrender.com)** — explore the deployed application.
+
 ---
 
 ## Overview
@@ -131,7 +135,7 @@ cd ASTRA-HEALTH-360
 **Windows PowerShell**
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\\.venv\\Scripts\\Activate.ps1
 ```
 
 **macOS / Linux**
